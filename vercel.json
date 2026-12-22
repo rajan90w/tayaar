@@ -1,0 +1,41 @@
+{
+ "$schema": "https://openapi.vercel.sh/vercel.json",
+ "framework": null,
+ "installCommand": "",
+ "buildCommand": "",
+ "outputDirectory": "public",
+ "rewrites": [
+  {
+   "source": "/dispatch",
+   "destination": "/index.html"
+  },
+  {
+   "source": "/crew",
+   "destination": "/index.html"
+  },
+  {
+   "source": "/hospital",
+   "destination": "/index.html"
+  },
+  {
+   "source": "/family",
+   "destination": "/index.html"
+  },
+  {
+   "source": "/evidence",
+   "destination": "/index.html"
+  },
+  {
+   "source": "/demo",
+   "destination": "/index.html"
+  },
+  {
+   "source": "/city.json",
+   "destination": "/city/mumbai/city.json"
+  },
+  {
+   "source": "/roads.json",
+   "destination": "/city/mumbai/roads.json"
+  }
+ ]
+}

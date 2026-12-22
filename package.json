@@ -1,0 +1,1 @@
+{"name":"tayaar","version":"1.0.0","type":"module","private":true,"engines":{"node":">=22.5"},"scripts":{"start":"node server/server.js","test":"node --test","bench":"node tools/bench.js"}}

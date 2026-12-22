@@ -1,0 +1,1009 @@
+{
+ "id": "mumbai",
+ "name": "Mumbai",
+ "center": [
+  19.09,
+  72.9
+ ],
+ "provenance": {
+  "roads": "REAL - OpenStreetMap (ODbL)",
+  "hospitalLocations": "REAL - OpenStreetMap (ODbL)",
+  "hospitalCapabilities": "ILLUSTRATIVE - to be verified with each hospital",
+  "liveReadiness": "SIMULATED",
+  "traffic": "MODELLED - hourly multipliers set so rush-hour speed matches published city averages",
+  "floodZones": "REAL place names, approximate extent; live status SIMULATED"
+ },
+ "traffic": [
+  1.0,
+  1.0,
+  1.0,
+  1.0,
+  1.0,
+  1.1,
+  1.3,
+  1.6,
+  2.1,
+  2.4,
+  2.4,
+  2.2,
+  2.0,
+  1.9,
+  1.9,
+  2.0,
+  2.2,
+  2.5,
+  2.7,
+  2.7,
+  2.4,
+  2.0,
+  1.6,
+  1.2
+ ],
+ "corridors": [
+  {
+   "id": "expressway",
+   "match": "Express Highway|Express Turnpike",
+   "traffic": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.15,
+    1.45,
+    1.9,
+    2.65,
+    3.1,
+    3.1,
+    2.8,
+    2.5,
+    2.35,
+    2.35,
+    2.5,
+    2.8,
+    3.25,
+    3.55,
+    3.55,
+    3.1,
+    2.5,
+    1.9,
+    1.3
+   ]
+  },
+  {
+   "id": "lbs",
+   "match": "Lal Bahadur Shastri|LBS",
+   "traffic": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.16,
+    1.48,
+    1.96,
+    2.76,
+    3.24,
+    3.24,
+    2.92,
+    2.6,
+    2.44,
+    2.44,
+    2.6,
+    2.92,
+    3.4,
+    3.72,
+    3.72,
+    3.24,
+    2.6,
+    1.96,
+    1.32
+   ]
+  },
+  {
+   "id": "link",
+   "match": "Vikh?roli Link|Chembur Link|Mulund Link|Goregaon Link|Mankhurd Link",
+   "traffic": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.14,
+    1.42,
+    1.84,
+    2.54,
+    2.96,
+    2.96,
+    2.68,
+    2.4,
+    2.26,
+    2.26,
+    2.4,
+    2.68,
+    3.1,
+    3.38,
+    3.38,
+    2.96,
+    2.4,
+    1.84,
+    1.28
+   ]
+  },
+  {
+   "id": "panvel",
+   "match": "Sion.Panvel",
+   "traffic": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.14,
+    1.42,
+    1.84,
+    2.54,
+    2.96,
+    2.96,
+    2.68,
+    2.4,
+    2.26,
+    2.26,
+    2.4,
+    2.68,
+    3.1,
+    3.38,
+    3.38,
+    2.96,
+    2.4,
+    1.84,
+    1.28
+   ]
+  },
+  {
+   "id": "fast",
+   "match": "Sea Link|Coastal Road|Freeway|Atal Setu",
+   "traffic": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.04,
+    1.14,
+    1.27,
+    1.5,
+    1.63,
+    1.63,
+    1.54,
+    1.45,
+    1.41,
+    1.41,
+    1.45,
+    1.54,
+    1.68,
+    1.77,
+    1.77,
+    1.63,
+    1.45,
+    1.27,
+    1.09
+   ]
+  }
+ ],
+ "floodZones": [
+  {
+   "id": "hindmata",
+   "name": "Hindmata",
+   "at": [
+    19.007,
+    72.8418
+   ],
+   "r": 420
+  },
+  {
+   "id": "dadar",
+   "name": "Dadar TT",
+   "at": [
+    19.0185,
+    72.8445
+   ],
+   "r": 300
+  },
+  {
+   "id": "kings",
+   "name": "King's Circle",
+   "at": [
+    19.029,
+    72.857
+   ],
+   "r": 380
+  },
+  {
+   "id": "sion",
+   "name": "Sion Circle",
+   "at": [
+    19.04,
+    72.863
+   ],
+   "r": 350
+  },
+  {
+   "id": "kurla",
+   "name": "Kurla LBS Marg",
+   "at": [
+    19.0725,
+    72.8795
+   ],
+   "r": 600
+  },
+  {
+   "id": "milan",
+   "name": "Milan Subway",
+   "at": [
+    19.0905,
+    72.842
+   ],
+   "r": 250
+  },
+  {
+   "id": "andheri",
+   "name": "Andheri Subway",
+   "at": [
+    19.1165,
+    72.8455
+   ],
+   "r": 250
+  },
+  {
+   "id": "chembur",
+   "name": "Chembur Colony",
+   "at": [
+    19.056,
+    72.893
+   ],
+   "r": 350
+  },
+  {
+   "id": "malad",
+   "name": "Malad Subway",
+   "at": [
+    19.188,
+    72.8465
+   ],
+   "r": 250
+  }
+ ],
+ "hospitals": [
+  {
+   "id": "KEM",
+   "name": "KEM Hospital",
+   "area": "Parel",
+   "at": [
+    19.0026,
+    72.842
+   ],
+   "type": "public",
+   "feed": "tap",
+   "caps": [
+    "icu",
+    "vent",
+    "cath",
+    "ct",
+    "neuro",
+    "trauma",
+    "ot",
+    "blood",
+    "obgyn"
+   ]
+  },
+  {
+   "id": "SION",
+   "name": "Lokmanya Tilak (Sion) Hospital",
+   "area": "Sion",
+   "at": [
+    19.0364,
+    72.8592
+   ],
+   "type": "public",
+   "feed": "tap",
+   "caps": [
+    "icu",
+    "vent",
+    "cath",
+    "ct",
+    "neuro",
+    "trauma",
+    "ot",
+    "blood",
+    "obgyn"
+   ]
+  },
+  {
+   "id": "NAIR",
+   "name": "BYL Nair Hospital",
+   "area": "Mumbai Central",
+   "at": [
+    18.9742,
+    72.8219
+   ],
+   "type": "public",
+   "feed": "none",
+   "caps": [
+    "icu",
+    "vent",
+    "cath",
+    "ct",
+    "neuro",
+    "trauma",
+    "ot",
+    "blood",
+    "obgyn"
+   ]
+  },
+  {
+   "id": "JJ",
+   "name": "Sir J.J. Hospital",
+   "area": "Byculla",
+   "at": [
+    18.9639,
+    72.8348
+   ],
+   "type": "public",
+   "feed": "none",
+   "caps": [
+    "icu",
+    "vent",
+    "cath",
+    "ct",
+    "neuro",
+    "trauma",
+    "ot",
+    "blood",
+    "obgyn"
+   ]
+  },
+  {
+   "id": "COOPER",
+   "name": "Dr R.N. Cooper Hospital",
+   "area": "Vile Parle",
+   "at": [
+    19.1079,
+    72.836
+   ],
+   "type": "public",
+   "feed": "tap",
+   "caps": [
+    "icu",
+    "vent",
+    "ct",
+    "trauma",
+    "ot",
+    "blood",
+    "obgyn"
+   ]
+  },
+  {
+   "id": "RAJA",
+   "name": "Rajawadi Hospital",
+   "area": "Ghatkopar",
+   "at": [
+    19.0788,
+    72.9014
+   ],
+   "type": "public",
+   "feed": "tap",
+   "caps": [
+    "icu",
+    "vent",
+    "ct",
+    "ot",
+    "blood",
+    "obgyn"
+   ]
+  },
+  {
+   "id": "BHABHA",
+   "name": "K.B. Bhabha Hospital",
+   "area": "Bandra",
+   "at": [
+    19.0574,
+    72.8334
+   ],
+   "type": "public",
+   "feed": "none",
+   "caps": [
+    "icu",
+    "ct",
+    "ot",
+    "blood",
+    "obgyn"
+   ]
+  },
+  {
+   "id": "KURLA",
+   "name": "Bhabha Hospital, Kurla",
+   "area": "Kurla",
+   "at": [
+    19.0708,
+    72.8781
+   ],
+   "type": "public",
+   "feed": "none",
+   "caps": [
+    "ot",
+    "blood",
+    "obgyn"
+   ]
+  },
+  {
+   "id": "SHAT",
+   "name": "Shatabdi Hospital",
+   "area": "Govandi",
+   "at": [
+    19.0496,
+    72.9111
+   ],
+   "type": "public",
+   "feed": "none",
+   "caps": [
+    "icu",
+    "ot",
+    "blood",
+    "obgyn"
+   ]
+  },
+  {
+   "id": "HBT",
+   "name": "HBT Trauma Care Hospital",
+   "area": "Jogeshwari",
+   "at": [
+    19.1409,
+    72.8537
+   ],
+   "type": "public",
+   "feed": "tap",
+   "caps": [
+    "icu",
+    "vent",
+    "ct",
+    "neuro",
+    "trauma",
+    "ot",
+    "blood"
+   ]
+  },
+  {
+   "id": "THANE",
+   "name": "Thane Civil Hospital",
+   "area": "Thane",
+   "at": [
+    19.1985,
+    72.9782
+   ],
+   "type": "public",
+   "feed": "none",
+   "caps": [
+    "icu",
+    "ct",
+    "ot",
+    "blood",
+    "obgyn"
+   ]
+  },
+  {
+   "id": "CSMH",
+   "name": "Chhatrapati Shivaji Hospital",
+   "area": "Kalwa",
+   "at": [
+    19.1923,
+    72.9867
+   ],
+   "type": "public",
+   "feed": "tap",
+   "caps": [
+    "icu",
+    "vent",
+    "ct",
+    "trauma",
+    "ot",
+    "blood",
+    "obgyn"
+   ]
+  },
+  {
+   "id": "CAMA",
+   "name": "Cama Hospital",
+   "area": "Fort",
+   "at": [
+    18.9424,
+    72.8321
+   ],
+   "type": "public",
+   "feed": "none",
+   "caps": [
+    "ot",
+    "blood",
+    "obgyn"
+   ]
+  },
+  {
+   "id": "LILA",
+   "name": "Lilavati Hospital",
+   "area": "Bandra",
+   "at": [
+    19.051,
+    72.8292
+   ],
+   "type": "private",
+   "feed": "live",
+   "caps": [
+    "icu",
+    "vent",
+    "cath",
+    "ct",
+    "neuro",
+    "trauma",
+    "ot",
+    "blood",
+    "obgyn"
+   ]
+  },
+  {
+   "id": "HINDUJA",
+   "name": "P.D. Hinduja Hospital",
+   "area": "Mahim",
+   "at": [
+    19.0332,
+    72.8386
+   ],
+   "type": "private",
+   "feed": "live",
+   "caps": [
+    "icu",
+    "vent",
+    "cath",
+    "ct",
+    "neuro",
+    "trauma",
+    "ot",
+    "blood"
+   ]
+  },
+  {
+   "id": "KOKILA",
+   "name": "Kokilaben Ambani Hospital",
+   "area": "Andheri West",
+   "at": [
+    19.1313,
+    72.8246
+   ],
+   "type": "private",
+   "feed": "live",
+   "caps": [
+    "icu",
+    "vent",
+    "cath",
+    "ct",
+    "neuro",
+    "trauma",
+    "ot",
+    "blood",
+    "obgyn"
+   ]
+  },
+  {
+   "id": "NANAV",
+   "name": "Nanavati Hospital",
+   "area": "Vile Parle",
+   "at": [
+    19.096,
+    72.84
+   ],
+   "type": "private",
+   "feed": "live",
+   "caps": [
+    "icu",
+    "vent",
+    "cath",
+    "ct",
+    "neuro",
+    "trauma",
+    "ot",
+    "blood",
+    "obgyn"
+   ]
+  },
+  {
+   "id": "FORTIS",
+   "name": "Fortis Hospital",
+   "area": "Mulund",
+   "at": [
+    19.1616,
+    72.9417
+   ],
+   "type": "private",
+   "feed": "live",
+   "caps": [
+    "icu",
+    "vent",
+    "cath",
+    "ct",
+    "neuro",
+    "trauma",
+    "ot",
+    "blood",
+    "obgyn"
+   ]
+  },
+  {
+   "id": "JUPITER",
+   "name": "Jupiter Hospital",
+   "area": "Thane",
+   "at": [
+    19.2096,
+    72.9724
+   ],
+   "type": "private",
+   "feed": "live",
+   "caps": [
+    "icu",
+    "vent",
+    "cath",
+    "ct",
+    "neuro",
+    "trauma",
+    "ot",
+    "blood",
+    "obgyn"
+   ]
+  },
+  {
+   "id": "SEVEN",
+   "name": "SevenHills Hospital",
+   "area": "Marol",
+   "at": [
+    19.1177,
+    72.878
+   ],
+   "type": "private",
+   "feed": "tap",
+   "caps": [
+    "icu",
+    "vent",
+    "cath",
+    "ct",
+    "neuro",
+    "ot",
+    "blood",
+    "obgyn"
+   ]
+  },
+  {
+   "id": "HOLYSP",
+   "name": "Holy Spirit Hospital",
+   "area": "Andheri East",
+   "at": [
+    19.1283,
+    72.8662
+   ],
+   "type": "private",
+   "feed": "tap",
+   "caps": [
+    "icu",
+    "vent",
+    "cath",
+    "ct",
+    "ot",
+    "blood",
+    "obgyn"
+   ]
+  },
+  {
+   "id": "HOLYF",
+   "name": "Holy Family Hospital",
+   "area": "Bandra",
+   "at": [
+    19.0555,
+    72.8271
+   ],
+   "type": "private",
+   "feed": "tap",
+   "caps": [
+    "icu",
+    "vent",
+    "cath",
+    "ct",
+    "ot",
+    "blood",
+    "obgyn"
+   ]
+  },
+  {
+   "id": "SOMAIYA",
+   "name": "K.J. Somaiya Hospital",
+   "area": "Sion",
+   "at": [
+    19.0471,
+    72.8749
+   ],
+   "type": "private",
+   "feed": "tap",
+   "caps": [
+    "icu",
+    "vent",
+    "cath",
+    "ct",
+    "neuro",
+    "ot",
+    "blood",
+    "obgyn"
+   ]
+  },
+  {
+   "id": "AHI",
+   "name": "Asian Heart Institute",
+   "area": "BKC",
+   "at": [
+    19.0653,
+    72.8609
+   ],
+   "type": "private",
+   "feed": "live",
+   "caps": [
+    "icu",
+    "vent",
+    "cath",
+    "blood",
+    "ot"
+   ]
+  },
+  {
+   "id": "RAHEJA",
+   "name": "S.L. Raheja Hospital",
+   "area": "Mahim",
+   "at": [
+    19.0464,
+    72.8425
+   ],
+   "type": "private",
+   "feed": "tap",
+   "caps": [
+    "icu",
+    "vent",
+    "cath",
+    "ct",
+    "neuro",
+    "ot",
+    "blood"
+   ]
+  },
+  {
+   "id": "ZEN",
+   "name": "Zen Multispeciality",
+   "area": "Chembur",
+   "at": [
+    19.0559,
+    72.897
+   ],
+   "type": "private",
+   "feed": "tap",
+   "caps": [
+    "icu",
+    "vent",
+    "cath",
+    "ct",
+    "neuro",
+    "ot",
+    "blood",
+    "obgyn"
+   ]
+  },
+  {
+   "id": "GODREJ",
+   "name": "Godrej Memorial Hospital",
+   "area": "Vikhroli",
+   "at": [
+    19.1042,
+    72.9279
+   ],
+   "type": "private",
+   "feed": "tap",
+   "caps": [
+    "icu",
+    "vent",
+    "ct",
+    "ot",
+    "blood",
+    "obgyn"
+   ]
+  },
+  {
+   "id": "GLEN",
+   "name": "Gleneagles Hospital",
+   "area": "Parel",
+   "at": [
+    18.9994,
+    72.8405
+   ],
+   "type": "private",
+   "feed": "live",
+   "caps": [
+    "icu",
+    "vent",
+    "cath",
+    "ct",
+    "neuro",
+    "ot",
+    "blood"
+   ]
+  },
+  {
+   "id": "JASLOK",
+   "name": "Jaslok Hospital",
+   "area": "Pedder Road",
+   "at": [
+    18.9716,
+    72.8099
+   ],
+   "type": "private",
+   "feed": "live",
+   "caps": [
+    "icu",
+    "vent",
+    "cath",
+    "ct",
+    "neuro",
+    "ot",
+    "blood"
+   ]
+  },
+  {
+   "id": "BOMBAY",
+   "name": "Bombay Hospital",
+   "area": "Marine Lines",
+   "at": [
+    18.9408,
+    72.8279
+   ],
+   "type": "private",
+   "feed": "live",
+   "caps": [
+    "icu",
+    "vent",
+    "cath",
+    "ct",
+    "neuro",
+    "trauma",
+    "ot",
+    "blood"
+   ]
+  },
+  {
+   "id": "WOCK",
+   "name": "Wockhardt Hospital",
+   "area": "Mumbai Central",
+   "at": [
+    18.9752,
+    72.824
+   ],
+   "type": "private",
+   "feed": "tap",
+   "caps": [
+    "icu",
+    "vent",
+    "cath",
+    "ct",
+    "neuro",
+    "ot",
+    "blood"
+   ]
+  },
+  {
+   "id": "APOLLO",
+   "name": "Apollo Hospitals",
+   "area": "Navi Mumbai",
+   "at": [
+    19.0205,
+    73.0291
+   ],
+   "type": "private",
+   "feed": "live",
+   "caps": [
+    "icu",
+    "vent",
+    "cath",
+    "ct",
+    "neuro",
+    "trauma",
+    "ot",
+    "blood",
+    "obgyn"
+   ]
+  },
+  {
+   "id": "DYP",
+   "name": "D.Y. Patil Hospital",
+   "area": "Nerul",
+   "at": [
+    19.0412,
+    73.0247
+   ],
+   "type": "private",
+   "feed": "tap",
+   "caps": [
+    "icu",
+    "vent",
+    "cath",
+    "ct",
+    "neuro",
+    "trauma",
+    "ot",
+    "blood",
+    "obgyn"
+   ]
+  },
+  {
+   "id": "RELNM",
+   "name": "Reliance Hospital",
+   "area": "Koparkhairane",
+   "at": [
+    19.105,
+    73.0127
+   ],
+   "type": "private",
+   "feed": "live",
+   "caps": [
+    "icu",
+    "vent",
+    "cath",
+    "ct",
+    "neuro",
+    "trauma",
+    "ot",
+    "blood"
+   ]
+  },
+  {
+   "id": "KARUNA",
+   "name": "Karuna Hospital",
+   "area": "Borivali",
+   "at": [
+    19.2412,
+    72.8531
+   ],
+   "type": "private",
+   "feed": "none",
+   "caps": [
+    "icu",
+    "vent",
+    "cath",
+    "ct",
+    "ot",
+    "blood",
+    "obgyn"
+   ]
+  },
+  {
+   "id": "WOCKMR",
+   "name": "Wockhardt Hospital",
+   "area": "Mira Road",
+   "at": [
+    19.2843,
+    72.8622
+   ],
+   "type": "private",
+   "feed": "tap",
+   "caps": [
+    "icu",
+    "vent",
+    "cath",
+    "ct",
+    "neuro",
+    "ot",
+    "blood",
+    "obgyn"
+   ]
+  }
+ ]
+}

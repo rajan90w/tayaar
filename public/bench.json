@@ -1,0 +1,211 @@
+{
+ "trials": 3000,
+ "generated": "2026-12-22",
+ "note": "SIMULATED. Real roads and hospital locations; hidden hospital states are generated.",
+ "worlds": {
+  "headline": {
+   "label": "Assumptions wrong by design",
+   "n": 3000,
+   "policies": {
+    "nearest": {
+     "mean": 45.7,
+     "median": 40.9,
+     "p90": 85.3,
+     "firstDoor": 19.2,
+     "within60": 74.3
+    },
+    "directory": {
+     "mean": 44.5,
+     "median": 40.2,
+     "p90": 87.2,
+     "firstDoor": 30,
+     "within60": 73.5
+    },
+    "score": {
+     "mean": 36.7,
+     "median": 26.8,
+     "p90": 84.1,
+     "firstDoor": 72.7,
+     "within60": 80.9
+    },
+    "tayaar": {
+     "mean": 35.1,
+     "median": 25.1,
+     "p90": 78.8,
+     "firstDoor": 84.7,
+     "within60": 84
+    }
+   },
+   "saved": {
+    "mean": 10.6,
+    "ci95": 0.6,
+    "slower": 16.7
+   }
+  },
+  "calibrated": {
+   "label": "Assumptions correct",
+   "n": 1000,
+   "policies": {
+    "nearest": {
+     "mean": 40.9,
+     "median": 37.4,
+     "p90": 72.4,
+     "firstDoor": 21.4,
+     "within60": 82.1
+    },
+    "directory": {
+     "mean": 38.7,
+     "median": 36.4,
+     "p90": 73.8,
+     "firstDoor": 34.7,
+     "within60": 82.1
+    },
+    "score": {
+     "mean": 29.9,
+     "median": 22.3,
+     "p90": 64.1,
+     "firstDoor": 83.1,
+     "within60": 88.5
+    },
+    "tayaar": {
+     "mean": 28.1,
+     "median": 21.8,
+     "p90": 55.4,
+     "firstDoor": 92.8,
+     "within60": 91.4
+    }
+   },
+   "saved": {
+    "mean": 12.8,
+    "ci95": 0.9,
+    "slower": 10.2
+   }
+  },
+  "nofeeds": {
+   "label": "No hospital shares any data",
+   "n": 1000,
+   "policies": {
+    "nearest": {
+     "mean": 45.7,
+     "median": 42.9,
+     "p90": 83,
+     "firstDoor": 19.2,
+     "within60": 73.9
+    },
+    "directory": {
+     "mean": 44.8,
+     "median": 41.8,
+     "p90": 84.7,
+     "firstDoor": 28.9,
+     "within60": 73.4
+    },
+    "score": {
+     "mean": 44.1,
+     "median": 42.1,
+     "p90": 83.9,
+     "firstDoor": 31.7,
+     "within60": 73.9
+    },
+    "tayaar": {
+     "mean": 41.5,
+     "median": 33.2,
+     "p90": 91.3,
+     "firstDoor": 55.9,
+     "within60": 75.9
+    }
+   },
+   "saved": {
+    "mean": 4.3,
+    "ci95": 1.1,
+    "slower": 26.6
+   }
+  }
+ },
+ "byCondition": {
+  "trauma": {
+   "n": 576,
+   "nearest": {
+    "mean": 61.9,
+    "median": 58.6,
+    "p90": 98.8,
+    "firstDoor": 6.4,
+    "within60": 52.4
+   },
+   "tayaar": {
+    "mean": 53.4,
+    "median": 41,
+    "p90": 111.4,
+    "firstDoor": 70.8,
+    "within60": 65.6
+   }
+  },
+  "stroke": {
+   "n": 598,
+   "nearest": {
+    "mean": 45.3,
+    "median": 41.8,
+    "p90": 79.8,
+    "firstDoor": 18.1,
+    "within60": 75.8
+   },
+   "tayaar": {
+    "mean": 31.6,
+    "median": 23.8,
+    "p90": 63.9,
+    "firstDoor": 90.6,
+    "within60": 88.5
+   }
+  },
+  "obs": {
+   "n": 608,
+   "nearest": {
+    "mean": 49.1,
+    "median": 44.2,
+    "p90": 87.6,
+    "firstDoor": 14.1,
+    "within60": 71.1
+   },
+   "tayaar": {
+    "mean": 40.9,
+    "median": 29.5,
+    "p90": 95.7,
+    "firstDoor": 74.2,
+    "within60": 78.6
+   }
+  },
+  "stemi": {
+   "n": 616,
+   "nearest": {
+    "mean": 38.2,
+    "median": 33.9,
+    "p90": 70.4,
+    "firstDoor": 25.5,
+    "within60": 83.8
+   },
+   "tayaar": {
+    "mean": 26,
+    "median": 19.1,
+    "p90": 54.8,
+    "firstDoor": 93,
+    "within60": 92.4
+   }
+  },
+  "resp": {
+   "n": 602,
+   "nearest": {
+    "mean": 35,
+    "median": 32.2,
+    "p90": 64.3,
+    "firstDoor": 31.4,
+    "within60": 87.2
+   },
+   "tayaar": {
+    "mean": 24.6,
+    "median": 19.1,
+    "p90": 48.9,
+    "firstDoor": 94,
+    "within60": 93.9
+   }
+  }
+ }
+}

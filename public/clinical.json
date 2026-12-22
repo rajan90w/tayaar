@@ -1,0 +1,21 @@
+{
+ "note": "City-independent. Priors, tau and need lists are ASSUMPTIONS for the prototype and must be reviewed by an emergency physician before any pilot.",
+ "resources": {
+  "icu":    {"label":"ICU bed","tau":60,"prior":{"public":0.45,"private":0.65}},
+  "vent":   {"label":"Ventilator","tau":90,"prior":{"public":0.55,"private":0.8}},
+  "cath":   {"label":"Cath lab + cardiologist","tau":180,"prior":{"public":0.6,"private":0.75}},
+  "ct":     {"label":"CT scanner","tau":720,"prior":{"public":0.9,"private":0.95}},
+  "neuro":  {"label":"Neuro team","tau":240,"prior":{"public":0.65,"private":0.65}},
+  "trauma": {"label":"Trauma team","tau":240,"prior":{"public":0.8,"private":0.65}},
+  "ot":     {"label":"Operating theatre","tau":90,"prior":{"public":0.65,"private":0.75}},
+  "blood":  {"label":"Blood on hand","tau":300,"prior":{"public":0.8,"private":0.8}},
+  "obgyn":  {"label":"Obstetrician","tau":240,"prior":{"public":0.85,"private":0.75}}
+ },
+ "conditions": {
+  "stemi":  {"label":"Heart attack","sms":"STEMI","needs":["cath","icu"],"prep":["Activate cath lab","Cardiologist to ER","Hold 1 ICU bed","Repeat ECG on arrival"]},
+  "stroke": {"label":"Stroke","sms":"STROKE","needs":["ct","neuro","icu"],"prep":["Clear the CT scanner","Neuro team to ER","Check clot-buster eligibility","Hold 1 ICU bed"]},
+  "trauma": {"label":"Major trauma","sms":"TRAUMA","needs":["trauma","ct","ot","blood","icu"],"prep":["Trauma team to bay","4 units O-negative ready","Theatre on standby","Clear the CT scanner"]},
+  "obs":    {"label":"Obstetric bleed","sms":"OBS-HAEM","needs":["obgyn","ot","blood","icu"],"prep":["Obstetrician to ER","Cross-match blood","Theatre on standby","Call neonatal team"]},
+  "resp":   {"label":"Breathing failure","sms":"RESP-FAIL","needs":["icu","vent"],"prep":["Ventilator to ER","Intubation trolley ready","Hold 1 ICU bed"]}
+ }
+}
