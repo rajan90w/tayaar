@@ -5,6 +5,22 @@
   19.09,
   72.9
  ],
+ "places": {
+  "Kurla, near LBS Marg": [19.0745, 72.8860],
+  "Ghatkopar East": [19.0860, 72.9080],
+  "Dadar West": [19.0180, 72.8400],
+  "Andheri East": [19.1150, 72.8600],
+  "Govandi": [19.0550, 72.9150],
+  "Mulund West": [19.1720, 72.9500],
+  "Borivali West": [19.2300, 72.8500],
+  "Vashi": [19.0750, 72.9980],
+  "Thane East, Kopri": [19.1826, 72.9733]
+ },
+ "rain": {
+  "heavy": { "hindmata": "slow", "kurla": "slow", "milan": "slow", "kings": "slow", "andheri": "slow" },
+  "red": { "hindmata": "closed", "kurla": "closed", "milan": "closed", "andheri": "closed", "kings": "slow", "dadar": "slow", "sion": "slow", "chembur": "slow", "malad": "slow" }
+ },
+ "start": { "incident": "Ghatkopar East", "desk": "LILA", "phone": "KURLA" },
  "provenance": {
   "roads": "REAL - OpenStreetMap (ODbL)",
   "hospitalLocations": "REAL - OpenStreetMap (ODbL)",

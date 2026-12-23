@@ -1,21 +1,32 @@
 {
- "note": "City-independent. Priors, tau and need lists are ASSUMPTIONS for the prototype and must be reviewed by an emergency physician before any pilot.",
+ "note": "City-independent. Priors, tau, serves and need lists are ASSUMPTIONS for the prototype and must be reviewed by an emergency physician before any pilot.",
+ "about": {
+  "tau": "minutes until a report has lost about two thirds of its weight",
+  "prior": "usual odds that this is available when nobody has told us anything",
+  "serves": "emergencies one department can handle at the same time (beds and ventilators are counted one by one instead)",
+  "no": "what a hospital tells the crew when this is the reason it cannot take the patient"
+ },
  "resources": {
-  "icu":    {"label":"ICU bed","tau":60,"prior":{"public":0.45,"private":0.65}},
-  "vent":   {"label":"Ventilator","tau":90,"prior":{"public":0.55,"private":0.8}},
-  "cath":   {"label":"Cath lab + cardiologist","tau":180,"prior":{"public":0.6,"private":0.75}},
-  "ct":     {"label":"CT scanner","tau":720,"prior":{"public":0.9,"private":0.95}},
-  "neuro":  {"label":"Neuro team","tau":240,"prior":{"public":0.65,"private":0.65}},
-  "trauma": {"label":"Trauma team","tau":240,"prior":{"public":0.8,"private":0.65}},
-  "ot":     {"label":"Operating theatre","tau":90,"prior":{"public":0.65,"private":0.75}},
-  "blood":  {"label":"Blood on hand","tau":300,"prior":{"public":0.8,"private":0.8}},
-  "obgyn":  {"label":"Obstetrician","tau":240,"prior":{"public":0.85,"private":0.75}}
+  "icu":    {"label":"ICU bed","tau":60,"prior":{"public":0.45,"private":0.65},"no":"No ICU bed free"},
+  "vent":   {"label":"Ventilator","tau":90,"prior":{"public":0.55,"private":0.8},"no":"No ventilator free"},
+  "cath":   {"label":"Cath lab + cardiologist","tau":180,"prior":{"public":0.6,"private":0.75},"serves":1,"no":"Cath lab is busy"},
+  "ct":     {"label":"CT scanner","tau":720,"prior":{"public":0.9,"private":0.95},"serves":3,"no":"CT scanner is down"},
+  "neuro":  {"label":"Neuro team","tau":240,"prior":{"public":0.65,"private":0.65},"serves":2,"no":"No neuro team"},
+  "trauma": {"label":"Trauma team","tau":240,"prior":{"public":0.8,"private":0.65},"serves":3,"no":"Trauma team is busy"},
+  "ot":     {"label":"Operating theatre","tau":90,"prior":{"public":0.65,"private":0.75},"serves":2,"no":"Operating theatre is busy"},
+  "blood":  {"label":"Blood on hand","tau":300,"prior":{"public":0.8,"private":0.8},"serves":4,"no":"Not enough blood"},
+  "obgyn":  {"label":"Obstetrician","tau":240,"prior":{"public":0.85,"private":0.75},"serves":2,"no":"No obstetrician"},
+  "er":     {"label":"Emergency ward","tau":45,"prior":{"public":1,"private":1},"serves":6,"no":"Emergency ward is full"}
  },
  "conditions": {
   "stemi":  {"label":"Heart attack","sms":"STEMI","needs":["cath","icu"],"prep":["Activate cath lab","Cardiologist to ER","Hold 1 ICU bed","Repeat ECG on arrival"]},
   "stroke": {"label":"Stroke","sms":"STROKE","needs":["ct","neuro","icu"],"prep":["Clear the CT scanner","Neuro team to ER","Check clot-buster eligibility","Hold 1 ICU bed"]},
   "trauma": {"label":"Major trauma","sms":"TRAUMA","needs":["trauma","ct","ot","blood","icu"],"prep":["Trauma team to bay","4 units O-negative ready","Theatre on standby","Clear the CT scanner"]},
   "obs":    {"label":"Obstetric bleed","sms":"OBS-HAEM","needs":["obgyn","ot","blood","icu"],"prep":["Obstetrician to ER","Cross-match blood","Theatre on standby","Call neonatal team"]},
-  "resp":   {"label":"Breathing failure","sms":"RESP-FAIL","needs":["icu","vent"],"prep":["Ventilator to ER","Intubation trolley ready","Hold 1 ICU bed"]}
- }
+  "resp":   {"label":"Breathing failure","sms":"RESP-FAIL","needs":["icu","vent"],"prep":["Ventilator to ER","Intubation trolley ready","Hold 1 ICU bed"]},
+  "other":  {"label":"Something else","sms":"EMERGENCY","needs":["icu","ct"],"extra":true,"prep":["Senior doctor to ER","Hold 1 ICU bed","Clear the CT scanner"]},
+  "yellow": {"label":"Serious injury","sms":"INJURY-SERIOUS","needs":["ct","ot","blood"],"extra":true,"incident":true,"prep":["Surgeon to ER","Clear the CT scanner","Cross-match blood"]},
+  "green":  {"label":"Minor injury","sms":"INJURY-MINOR","needs":[],"extra":true,"incident":true,"prep":["Space in the minor injuries area"]}
+ },
+ "critical": {"label":"No pulse or airway","prep":["Crash team to the door","Airway trolley and defibrillator ready","Clear the resuscitation bay"]}
 }

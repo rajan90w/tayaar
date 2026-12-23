@@ -4,6 +4,7 @@
  "installCommand": "",
  "buildCommand": "",
  "outputDirectory": "public",
+ "trailingSlash": false,
  "rewrites": [
   {
    "source": "/dispatch",
@@ -15,6 +16,10 @@
   },
   {
    "source": "/hospital",
+   "destination": "/index.html"
+  },
+  {
+   "source": "/phone",
    "destination": "/index.html"
   },
   {
@@ -36,6 +41,33 @@
   {
    "source": "/roads.json",
    "destination": "/city/mumbai/roads.json"
+  },
+  {
+   "source": "/map.json",
+   "destination": "/city/mumbai/map.json"
+  },
+  {
+   "source": "/api/info",
+   "destination": "/hosted.json"
+  }
+ ],
+ "headers": [
+  {
+   "source": "/(.*)",
+   "headers": [
+    {
+     "key": "x-content-type-options",
+     "value": "nosniff"
+    },
+    {
+     "key": "referrer-policy",
+     "value": "no-referrer"
+    },
+    {
+     "key": "content-security-policy",
+     "value": "default-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; object-src 'none'; base-uri 'none'; frame-ancestors 'self'"
+    }
+   ]
   }
  ]
 }

@@ -1,1 +1,15 @@
-{"name":"tayaar","version":"1.0.0","type":"module","private":true,"engines":{"node":">=22.5"},"scripts":{"start":"node server/server.js","test":"node --test","bench":"node tools/bench.js"}}
+{
+  "name": "tayaar",
+  "version": "2.0.0",
+  "description": "Ambulance routing to the hospital that is ready, not merely the nearest",
+  "type": "module",
+  "private": true,
+  "engines": { "node": "^22.13.0 || >=23.4.0" },
+  "scripts": {
+    "start": "node server/server.js",
+    "secure": "node server/server.js --secure",
+    "test": "node --test",
+    "e2e": "node tools/e2e.mjs shots",
+    "bench": "node tools/bench.js"
+  }
+}
